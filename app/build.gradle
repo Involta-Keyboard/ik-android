@@ -1,0 +1,84 @@
+import java.security.MessageDigest
+
+apply plugin: 'com.android.application'
+
+// sherpa-onnx (Apache-2.0) ships its Android runtime as a GitHub release AAR, not on Maven.
+// Pinned by version and sha256; fetched once into third_party/ (git-ignored).
+def sherpaVersion = '2.0.3'
+def sherpaSha256 = '4c766e2e74c9d33d595338c21fe3b305c73ba45d47e96a235675c33142a2ec50'
+def sherpaAar = rootProject.file("third_party/sherpa-onnx-${sherpaVersion}.aar")
+
+static String sha256Of(File f) {
+    def md = MessageDigest.getInstance('SHA-256')
+    f.withInputStream { is ->
+        byte[] buf = new byte[1 << 16]
+        int n
+        while ((n = is.read(buf)) > 0) md.update(buf, 0, n)
+    }
+    return md.digest().encodeHex().toString()
+}
+
+if (!sherpaAar.exists()) {
+    sherpaAar.parentFile.mkdirs()
+    def url = "https://github.com/k2-fsa/sherpa-onnx/releases/download/v${sherpaVersion}/sherpa-onnx-${sherpaVersion}.aar"
+    logger.lifecycle("Downloading ${url}")
+    def tmp = new File(sherpaAar.path + '.part')
+    new URL(url).withInputStream { input -> tmp.withOutputStream { it << input } }
+    tmp.renameTo(sherpaAar)
+}
+if (sha256Of(sherpaAar) != sherpaSha256) {
+    throw new GradleException("sha256 mismatch for ${sherpaAar}; delete it and retry")
+}
+
+android {
+    namespace 'rkr.simplekeyboard.inputmethod'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'ru.involta.keyboard'
+        minSdkVersion 24
+        targetSdkVersion 36
+        versionCode 1
+        versionName '0.1.0'
+        ndk {
+            // Target device class is arm64 (Xiaomi 17, arm64 emulator on Apple silicon).
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging false
+        }
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+}
+
+dependencies {
+    implementation files(sherpaAar)
+    testImplementation 'junit:junit:4.13.2'
+}

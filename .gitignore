@@ -1,0 +1,29 @@
+# Build outputs
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Gradle
+.gradle/
+.kotlin/
+
+# Local machine config
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Keystores
+*.jks
+*.keystore
+
+# Downloaded native runtime and ASR model files (fetched by Gradle / the app, pinned by sha256)
+third_party/
+models/
+*.onnx

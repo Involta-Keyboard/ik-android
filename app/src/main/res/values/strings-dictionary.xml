@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Personal dictionary screen (ТЗ p.14). Russian is the product language. -->
+<resources>
+    <string name="ik_dict_title">Персональный словарь</string>
+    <string name="ik_dict_open">Словарь и правила</string>
+    <string name="ik_dict_search">Найти слово или правило</string>
+    <string name="ik_dict_words">ИЗУЧЕННЫЕ СЛОВА</string>
+    <string name="ik_dict_rules">ПРАВИЛА ЗАМЕН</string>
+    <string name="ik_dict_empty">Пока пусто. Словарь пополняется, когда вы исправляете распознанные слова и нажимаете «Далее».</string>
+    <string name="ik_dict_hint">Свайп влево — удалить, вправо — повысить вес, тап — параметры.</string>
+    <string name="ik_dict_word_line">%1$s · %2$d исправлений</string>
+    <string name="ik_dict_rule_line">подтверждений %1$d, отмен %2$d</string>
+    <string name="ik_dict_weight">Вес %1$s</string>
+    <string name="ik_dict_off">выключено</string>
+
+    <string name="ik_dict_settings">Настройки словаря</string>
+    <string name="ik_dict_enabled">Словарь включён</string>
+    <string name="ik_dict_learning">Учиться на моих правках</string>
+    <string name="ik_dict_learning_note">Учитываются только правки, оставшиеся после «Далее». В полях паролей и в приложениях, запретивших обучение, ничего не сохраняется. Аудио не хранится.</string>
+    <string name="ik_dict_case_model">Модель регистра (эксперимент)</string>
+    <string name="ik_dict_case_model_note">Малая локальная модель выбирает между «Роман» и «роман» по контексту. Работает в фоне после диктовки.</string>
+    <string name="ik_dict_case_model_unavailable">В этой сборке модели нет: для неё нужен нативный мост к ONNX Runtime из sherpa-onnx.</string>
+    <string name="ik_dict_global_weight">Общий вес словаря: %1$s</string>
+
+    <string name="ik_dict_add_word">Добавить слово</string>
+    <string name="ik_dict_add_rule">Добавить правило</string>
+    <string name="ik_dict_export">Экспорт в JSON</string>
+    <string name="ik_dict_import">Импорт из JSON</string>
+    <string name="ik_dict_reset">Сбросить словарь</string>
+    <string name="ik_dict_reset_confirm">Удалить все слова, правила и журнал правок? Это нельзя отменить.</string>
+    <string name="ik_dict_exported">Словарь сохранён</string>
+    <string name="ik_dict_imported">Импортировано: слов %1$d, правил %2$d</string>
+    <string name="ik_dict_import_failed">Не удалось импортировать: %1$s</string>
+    <string name="ik_dict_deleted">Удалено: %1$s</string>
+    <string name="ik_dict_weight_up">%1$s: вес %2$s</string>
+
+    <string name="ik_dict_canonical">Слово (как писать)</string>
+    <string name="ik_dict_language">Язык (ru / en)</string>
+    <string name="ik_dict_type">Тип</string>
+    <string name="ik_dict_pronunciation">Как слышится (через «/»), необязательно</string>
+    <string name="ik_dict_entry_weight">Вес (0–10)</string>
+    <string name="ik_dict_entry_enabled">Включено</string>
+    <string name="ik_dict_heard">Распознаётся как</string>
+    <string name="ik_dict_correct">Заменять на</string>
+    <string name="ik_dict_contexts">Контекст (слова через запятую)</string>
+    <string name="ik_dict_negatives">Не заменять рядом со словами</string>
+    <string name="ik_dict_mode">Режим</string>
+    <string name="ik_dict_save">Сохранить</string>
+    <string name="ik_dict_cancel">Отмена</string>
+    <string name="ik_dict_delete">Удалить</string>
+
+    <string name="ik_dict_morph">Формы слов (OpenCorpora)</string>
+    <string name="ik_dict_morph_note">Барабан предложит другие падежи и формы русских слов. Данные OpenCorpora, лицензия CC BY-SA 3.0, скачиваются отдельно.</string>
+    <string name="ik_dict_morph_download">Скачать (%1$d МБ)</string>
+    <string name="ik_dict_morph_delete">Удалить данные форм</string>
+    <string name="ik_dict_morph_ready">Установлено, sha256 проверен</string>
+    <string name="ik_dict_morph_progress">Загрузка: %1$d из %2$d МБ</string>
+    <string name="ik_dict_morph_failed">Ошибка загрузки: %1$s</string>
+</resources>

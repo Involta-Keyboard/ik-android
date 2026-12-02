@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Involta Keyboard: landscape keeps the keyboard proportionate, leaving room for the draft. -->
+<resources>
+    <dimen name="ik_entry_strip_height">30dp</dimen>
+</resources>

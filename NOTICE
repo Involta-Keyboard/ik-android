@@ -1,0 +1,27 @@
+Involta Keyboard (Android)
+
+This product includes software developed as Simple Keyboard
+(https://github.com/rkkr/simple-keyboard, Apache License 2.0), itself based on the
+Android Open Source Project LatinIME keyboard (Copyright The Android Open Source
+Project, Apache License 2.0). The Simple Keyboard sources were modified; see
+UPSTREAM.md for the pinned upstream commit and the list of changed files.
+
+This product bundles sherpa-onnx (https://github.com/k2-fsa/sherpa-onnx, Apache
+License 2.0), which bundles ONNX Runtime (Copyright Microsoft Corporation, MIT
+License, with third-party notices in app/src/main/assets/licenses/).
+
+At the user's request the app downloads the GigaAM v4 speech model
+(https://github.com/salute-developers/GigaAM, MIT License).
+
+The app ships asr/gigaam-v4-e2e-bpe.vocab (13 KB): the SentencePiece vocabulary of the
+GigaAM v4 e2e tokenizer (ai-sage/GigaAM-v4 revision 180301a192bb45bc2b2ca122e0d4aab24ffe7a96,
+file e2e_tokenizer.model, MIT License) in sherpa-onnx's bpe.vocab text format, used for
+hotword biasing.
+
+At the user's request the app downloads Russian morphology data: the OpenCorpora
+dictionary (https://opencorpora.org, dictionary revision 417150), licensed under Creative
+Commons Attribution-ShareAlike 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), in
+the binary form compiled by pymorphy3-dicts-ru 2.4.417150.4580142
+(https://pypi.org/project/pymorphy3-dicts-ru/, packaging code under the MIT License),
+downloaded from PyPI and checked by sha256. The data files are used unmodified and are
+not bundled in the app.

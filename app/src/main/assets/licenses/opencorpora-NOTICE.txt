@@ -1,0 +1,12 @@
+Russian morphology data (optional download, «Словарь и правила» → «Формы слов»)
+
+OpenCorpora dictionary (https://opencorpora.org), dictionary revision 417150,
+licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported licence:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Binary form compiled by pymorphy3-dicts-ru 2.4.417150.4580142
+(https://pypi.org/project/pymorphy3-dicts-ru/; its packaging code is MIT, the data is
+CC BY-SA 3.0). The app downloads the package from PyPI only at the user's request,
+verifies its sha256 (718bac64c73c10c16073a199402657283d9b64c04188b694f6d3e9b0d85440f4)
+and uses the files meta.json, paradigms.array, suffixes.json and words.dawg unmodified.
+The data is not part of the app and is not relicensed.

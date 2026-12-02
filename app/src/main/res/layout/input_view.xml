@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2011, The Android Open Source Project
+** Copyright 2026, Raimondas Rimkus
+** Modifications Copyright 2026, Involta Keyboard: dictation strip and inline draft host
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+
+<rkr.simplekeyboard.inputmethod.latin.InputView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/inputViewStyle">
+    <!-- Involta Keyboard: column = [inline draft host][dictation strip][keyboard]. The strip's
+         position here is the only place that decides where the dictation entry sits. -->
+    <LinearLayout
+        android:id="@+id/ime_column"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical">
+        <FrameLayout
+            android:id="@+id/draft_inline_host"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone" />
+        <ru.involta.keyboard.ui.VoiceEntryStrip
+            android:id="@+id/voice_entry_strip"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/ik_entry_strip_height" />
+        <FrameLayout
+            android:id="@+id/keyboard_frame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <rkr.simplekeyboard.inputmethod.keyboard.MainKeyboardView
+                android:id="@+id/keyboard_view"
+                android:layoutDirection="ltr"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </FrameLayout>
+    </LinearLayout>
+</rkr.simplekeyboard.inputmethod.latin.InputView>

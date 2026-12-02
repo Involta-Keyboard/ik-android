@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Involta Keyboard UI strings. Russian is the product language (ТЗ v0.3). -->
+<resources>
+    <string name="ik_dictate">Диктовать</string>
+    <string name="ik_stop">Стоп</string>
+    <string name="ik_cancel">← Отменить</string>
+    <string name="ik_next">Далее →</string>
+    <string name="ik_copy">Копировать</string>
+    <string name="ik_copied">Черновик скопирован</string>
+    <string name="ik_recovery">Поле ввода сменилось или закрылось — текст не вставлен. Скопируйте черновик, чтобы не потерять его.</string>
+    <string name="ik_model_missing">Сначала скачайте модель распознавания</string>
+    <string name="ik_mic_error">Микрофон недоступен</string>
+    <string name="ik_asr_error">Ошибка распознавания: %1$s</string>
+    <string name="ik_mic_rationale">Микрофон нужен только для диктовки и включается, пока идёт запись. Звук обрабатывается на телефоне и никуда не отправляется.</string>
+    <string name="ik_mic_granted">Микрофон разрешён — нажмите «Диктовать» ещё раз</string>
+    <string name="ik_mic_denied">Без доступа к микрофону диктовка не работает. Разрешение можно включить в настройках приложения.</string>
+
+    <string name="ik_main_keyboard">Клавиатура</string>
+    <string name="ik_main_enable">Включить в системных настройках</string>
+    <string name="ik_main_pick">Выбрать клавиатуру</string>
+    <string name="ik_main_layouts">Раскладки и вид</string>
+    <string name="ik_main_status_on">Involta Keyboard включена</string>
+    <string name="ik_main_status_off">Involta Keyboard не включена</string>
+    <string name="ik_main_model">Модель распознавания</string>
+    <string name="ik_main_download">Скачать (%1$d МБ)</string>
+    <string name="ik_main_delete">Удалить модель</string>
+    <string name="ik_main_cancel_download">Остановить</string>
+    <string name="ik_main_model_ready">Готова, sha256 проверен. Диктовка работает без сети.</string>
+    <string name="ik_main_model_absent">Не скачана</string>
+    <string name="ik_main_model_progress">Загрузка: %1$d из %2$d МБ</string>
+    <string name="ik_main_model_failed">Ошибка загрузки: %1$s</string>
+    <string name="ik_main_test">Проверка</string>
+    <string name="ik_main_test_hint">Поле для проверки клавиатуры</string>
+    <string name="ik_main_licenses">Лицензии</string>
+    <string name="ik_main_debug_wav">Отладка: вместо микрофона звучит файл debug_source.wav</string>
+    <string name="ik_licenses_title">Лицензии</string>
+</resources>
